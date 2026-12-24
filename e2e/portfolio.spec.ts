@@ -37,6 +37,19 @@ test("payment demo can create a fictional payment", async ({ page }) => {
   await expect(page.getByText("created pay_1", { exact: true })).toBeVisible();
 });
 
+test("resume download follows the active locale", async ({ page }) => {
+  await page.goto("/pt-br");
+  await expect(page.locator("#hero").getByRole("link", { name: "Baixar currículo" })).toHaveAttribute(
+    "href",
+    "/resume/CV_Daniel_Andrade_PT.pdf",
+  );
+  await page.goto("/en");
+  await expect(page.locator("#hero").getByRole("link", { name: "Download Resume" })).toHaveAttribute(
+    "href",
+    "/resume/CV_Daniel_Andrade_EN.pdf",
+  );
+});
+
 test("whatsapp email and linkedin links are present", async ({ page }) => {
   await page.goto("/en");
   await expect(page.getByRole("link", { name: "WhatsApp" }).first()).toHaveAttribute(

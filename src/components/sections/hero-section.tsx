@@ -4,12 +4,14 @@ import { siteConfig } from "@/config/site";
 import { profile } from "@/content/profile";
 import { mailtoHref, whatsappHref } from "@/lib/contact";
 import { withBasePath } from "@/lib/paths";
+import { getResume } from "@/lib/resume";
 import type { Locale } from "@/types/content";
 import { LocalClock } from "./local-clock";
 
 export async function HeroSection() {
   const t = await getTranslations("Hero");
   const locale = (await getLocale()) as Locale;
+  const resume = getResume(locale);
 
   return (
     <section id="hero" className="section-shell relative z-10 grid min-h-screen items-center gap-10 pb-24 pt-28 lg:grid-cols-[1.05fr_0.95fr]">
@@ -33,8 +35,8 @@ export async function HeroSection() {
             {t("work")}
           </a>
           <a
-            href={withBasePath(siteConfig.resumePath)}
-            download={siteConfig.resumeFileName}
+            href={withBasePath(resume.path)}
+            download={resume.fileName}
             className="rounded-full border border-line px-5 py-3 text-center text-sm"
           >
             {t("resume")}

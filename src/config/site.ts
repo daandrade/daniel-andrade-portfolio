@@ -10,8 +10,6 @@ export const siteConfig = {
   github: "https://github.com/daandrade",
   availabilityConfirmed: false,
   defaultUrl: "http://localhost:3000",
-  resumePath: "/resume/CV_Daniel_Andrade.pdf",
-  resumeFileName: "CV_Daniel_Andrade.pdf",
 } as const;
 
 export function getSiteUrl(): string {

@@ -5,11 +5,13 @@ import { useState } from "react";
 import { siteConfig } from "@/config/site";
 import { mailtoHref, whatsappHref } from "@/lib/contact";
 import { withBasePath } from "@/lib/paths";
+import { getResume } from "@/lib/resume";
 import type { Locale } from "@/types/content";
 
 export function ContactSection() {
   const t = useTranslations("Contact");
   const locale = useLocale() as Locale;
+  const resume = getResume(locale);
   const [copied, setCopied] = useState(false);
 
   const copyEmail = async () => {
@@ -44,7 +46,7 @@ export function ContactSection() {
           <a href={siteConfig.github} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 text-sm">
             {t("github")}
           </a>
-          <a href={withBasePath(siteConfig.resumePath)} download={siteConfig.resumeFileName} className="rounded-full border border-line px-5 py-3 text-sm">
+          <a href={withBasePath(resume.path)} download={resume.fileName} className="rounded-full border border-line px-5 py-3 text-sm">
             {t("resume")}
           </a>
         </div>

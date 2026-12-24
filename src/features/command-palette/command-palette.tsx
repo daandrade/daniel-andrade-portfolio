@@ -8,6 +8,7 @@ import { projects } from "@/content/projects";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { whatsappHref } from "@/lib/contact";
 import { withBasePath } from "@/lib/paths";
+import { getResume } from "@/lib/resume";
 import type { Locale } from "@/types/content";
 
 type Command = {
@@ -27,6 +28,7 @@ export function CommandPalette() {
   const [active, setActive] = useState(0);
 
   const commands = useMemo<Command[]>(() => {
+    const resume = getResume(locale);
     const go = (hash: string) => {
       router.push(`/${hash}`);
       const id = hash.replace("#", "");
@@ -75,8 +77,8 @@ export function CommandPalette() {
         group: t("actions"),
         run: () => {
           const link = document.createElement("a");
-          link.href = withBasePath(siteConfig.resumePath);
-          link.download = siteConfig.resumeFileName;
+          link.href = withBasePath(resume.path);
+          link.download = resume.fileName;
           link.click();
         },
       },

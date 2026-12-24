@@ -33,7 +33,8 @@ export async function HeroSection() {
             {t("work")}
           </a>
           <a
-            href={withBasePath(`/resume/daniel-andrade-${locale}.pdf`)}
+            href={withBasePath(siteConfig.resumePath)}
+            download={siteConfig.resumeFileName}
             className="rounded-full border border-line px-5 py-3 text-center text-sm"
           >
             {t("resume")}

@@ -44,7 +44,7 @@ export function ContactSection() {
           <a href={siteConfig.github} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 text-sm">
             {t("github")}
           </a>
-          <a href={withBasePath(`/resume/daniel-andrade-${locale}.pdf`)} className="rounded-full border border-line px-5 py-3 text-sm">
+          <a href={withBasePath(siteConfig.resumePath)} download={siteConfig.resumeFileName} className="rounded-full border border-line px-5 py-3 text-sm">
             {t("resume")}
           </a>
         </div>

@@ -74,7 +74,10 @@ export function CommandPalette() {
         label: t("resume"),
         group: t("actions"),
         run: () => {
-          window.open(withBasePath(`/resume/daniel-andrade-${locale}.pdf`), "_blank", "noopener,noreferrer");
+          const link = document.createElement("a");
+          link.href = withBasePath(siteConfig.resumePath);
+          link.download = siteConfig.resumeFileName;
+          link.click();
         },
       },
       {

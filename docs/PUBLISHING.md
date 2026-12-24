@@ -4,7 +4,7 @@ The public GitHub Pages URL is:
 
 https://daandrade.github.io/daniel-andrade-portfolio/
 
-GitHub Pages serves a static export. The assistant uses local search in that environment, because the optional Ollama API route is not available on Pages.
+GitHub Pages serves a static export from the `gh-pages` branch. The assistant uses local search in that environment, because the optional Ollama API route is not available on Pages.
 
 For another host:
 

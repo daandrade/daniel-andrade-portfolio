@@ -1,0 +1,170 @@
+{
+  "Metadata": {
+    "title": "Daniel Andrade — Engenheiro de Software Sênior",
+    "description": "Engenheiro de Software Sênior com foco em backend, system design e IA aplicada. Sistemas financeiros, APIs, filas e integrações confiáveis.",
+    "ogAlt": "Daniel Andrade, Engenheiro de Software Sênior"
+  },
+  "Nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "aiLab": "AI Lab",
+    "contact": "Contato",
+    "talk": "Vamos conversar",
+    "command": "Paleta de comandos",
+    "menu": "Abrir menu",
+    "close": "Fechar menu",
+    "language": "Idioma",
+    "skip": "Ir para o conteúdo"
+  },
+  "Hero": {
+    "role": "Engenheiro de Software Sênior",
+    "pillars": "Backend Engineering. System Design. Applied AI.",
+    "talk": "Vamos conversar",
+    "work": "Ver meu trabalho",
+    "resume": "Baixar currículo",
+    "location": "Brasil",
+    "localTime": "Horário local",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "lattice": "Modelo interativo de um sistema distribuído. Um diagrama mais leve aparece quando o WebGL não está disponível."
+  },
+  "About": {
+    "kicker": "Sobre",
+    "title": "Engenharia que precisa continuar correta.",
+    "education": "Formação",
+    "languages": "Idiomas",
+    "courses": "Cursos selecionados",
+    "recommendations": "Recomendações públicas",
+    "portrait": "Composição autoral com monograma de Daniel Andrade"
+  },
+  "Experience": {
+    "kicker": "Experiência",
+    "title": "Da entrega à liderança técnica.",
+    "intro": "Uma década de trabalho em produto e, depois, mais ownership sobre sistemas financeiros, arquitetura e padrão de time.",
+    "context": "Contexto",
+    "responsibilities": "Responsabilidades",
+    "problems": "Problemas tratados",
+    "decisions": "Decisões técnicas",
+    "technologies": "Tecnologias",
+    "outcomes": "Resultados registrados",
+    "select": "Selecionar um cargo"
+  },
+  "Expertise": {
+    "kicker": "Especialidade de engenharia",
+    "title": "Explore o sistema, não uma barra de skill.",
+    "intro": "Selecione uma camada da aplicação para ver as competências relacionadas. Experiência profissional, estudos e ferramentas só deste portfólio aparecem separados.",
+    "professional": "Profissional",
+    "study": "Estudo / experimental",
+    "portfolio": "Este portfólio",
+    "accessible": "Versão textual das competências"
+  },
+  "Projects": {
+    "kicker": "Projetos em destaque",
+    "title": "Estudos de caso com status honesto.",
+    "open": "Abrir estudo de caso",
+    "demo": "Abrir demo",
+    "back": "Voltar aos projetos"
+  },
+  "Playground": {
+    "kicker": "Playground de engenharia",
+    "title": "Prova, não decoração.",
+    "intro": "Três instrumentos locais. Cada um executa lógica real no browser e identifica o que é simulado.",
+    "payments": "Processamento de pagamentos",
+    "sql": "Comparação SQL",
+    "rag": "Visualizador de RAG"
+  },
+  "Payments": {
+    "create": "Criar pagamento",
+    "burst": "Enviar 3 requisições",
+    "duplicate": "Repetir duplicata",
+    "outage": "Alternar indisponibilidade",
+    "reset": "Reiniciar",
+    "speed": "Velocidade",
+    "queue": "Fila",
+    "logs": "Log de eventos",
+    "processed": "Processados",
+    "duplicates": "Duplicidades evitadas",
+    "inflight": "Em andamento",
+    "idle": "Ocioso",
+    "note": "Somente pagamentos fictícios. Nenhuma transação real é criada."
+  },
+  "Sql": {
+    "scenario": "Cenário",
+    "mysql": "MySQL",
+    "sqlserver": "SQL Server",
+    "result": "Resultado",
+    "divergence": "Divergência",
+    "equivalent": "Os resultados são equivalentes",
+    "note": "As comparações rodam sobre fixtures locais com um motor consciente do dialeto. Isto não é um servidor MySQL ou SQL Server ao vivo. SQL arbitrário não é aceito."
+  },
+  "Rag": {
+    "placeholder": "Faça uma pergunta sobre o corpus de demonstração",
+    "run": "Recuperar",
+    "method": "Método: recuperação lexical local (BM25). Nenhum modelo de linguagem gera esta resposta.",
+    "chunks": "Trechos dos documentos",
+    "ranking": "Ranking de relevância",
+    "context": "Contexto montado",
+    "answer": "Resposta fundamentada",
+    "sources": "Fontes",
+    "empty": "Nenhum trecho teve pontuação suficiente para sustentar uma resposta."
+  },
+  "Assistant": {
+    "kicker": "Ask Daniel AI",
+    "title": "Pergunte sobre o trabalho, não sobre uma persona.",
+    "intro": "As respostas usam uma base local de informações profissionais verificadas. Se um modelo local não estiver disponível, o assistente permanece em modo de busca e declara isso.",
+    "placeholder": "Pergunte sobre experiência, projetos ou contato",
+    "send": "Enviar",
+    "modeSearch": "Modo de busca local",
+    "modeModel": "Modo com modelo local",
+    "loading": "Recuperando informações verificadas…",
+    "error": "O assistente não conseguiu concluir este pedido.",
+    "unknown": "Não tenho informação verificada sobre isso.",
+    "suggestions": "Perguntas sugeridas"
+  },
+  "Contact": {
+    "kicker": "Contato",
+    "title": "Vamos construir algo relevante.",
+    "copy": "Copiar email",
+    "copied": "Email copiado",
+    "resume": "Baixar currículo",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "Command": {
+    "placeholder": "Buscar seções, projetos e ações",
+    "empty": "Nenhum comando correspondente",
+    "navigate": "Navegar",
+    "projects": "Projetos",
+    "actions": "Ações",
+    "copyEmail": "Copiar email",
+    "whatsapp": "Abrir WhatsApp",
+    "linkedin": "Abrir LinkedIn",
+    "github": "Abrir GitHub",
+    "resume": "Baixar currículo",
+    "language": "Trocar idioma",
+    "assistant": "Abrir Ask Daniel AI",
+    "motionOn": "Ativar animações",
+    "motionOff": "Reduzir animações"
+  },
+  "Footer": {
+    "note": "As informações profissionais se limitam a fontes públicas verificadas e ao currículo atual."
+  },
+  "ProjectPage": {
+    "problem": "Problema",
+    "context": "Contexto",
+    "solution": "Solução",
+    "architecture": "Arquitetura",
+    "technologies": "Tecnologias",
+    "decisions": "Decisões técnicas",
+    "challenges": "Desafios",
+    "tradeoffs": "Trade-offs",
+    "results": "Resultados registrados",
+    "status": "Status",
+    "demo": "Demonstração interativa"
+  }
+}

@@ -1,0 +1,54 @@
+import { expect, test } from "@playwright/test";
+
+test("english home shows identity and contact", async ({ page }) => {
+  await page.goto("/en");
+  await expect(page.getByRole("heading", { name: "Daniel Andrade" })).toBeVisible();
+  await expect(page.locator("#hero").getByText("Senior Software Engineer")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Let's Talk" }).first()).toBeVisible();
+});
+
+test("language switch keeps a shareable locale path", async ({ page }) => {
+  await page.goto("/en");
+  await page.getByRole("button", { name: "Language" }).click();
+  await expect(page).toHaveURL(/\/pt-br/);
+  await expect(page.getByText("Engenheiro de Software Sênior").first()).toBeVisible();
+});
+
+test("command palette opens with keyboard", async ({ page }) => {
+  await page.goto("/en");
+  const trigger = page.getByRole("button", { name: "Ctrl K" });
+  if (await trigger.isVisible()) {
+    await trigger.click();
+  } else {
+    await page.keyboard.press("Control+K");
+  }
+  await expect(page.getByPlaceholder("Search sections, projects and actions")).toBeVisible();
+});
+
+test("project case study is reachable", async ({ page }) => {
+  await page.goto("/en/projects/atlas");
+  await expect(page.getByRole("heading", { name: /Atlas/ })).toBeVisible();
+  await expect(page.getByText("Experimental project")).toBeVisible();
+});
+
+test("payment demo can create a fictional payment", async ({ page }) => {
+  await page.goto("/en#payments");
+  await page.getByRole("button", { name: "Create payment" }).click();
+  await expect(page.getByText("created pay_1", { exact: true })).toBeVisible();
+});
+
+test("whatsapp email and linkedin links are present", async ({ page }) => {
+  await page.goto("/en");
+  await expect(page.getByRole("link", { name: "WhatsApp" }).first()).toHaveAttribute(
+    "href",
+    /wa\.me\/5511989012825/,
+  );
+  await expect(page.getByRole("link", { name: "Email" }).first()).toHaveAttribute(
+    "href",
+    "mailto:andradedaniel467@gmail.com",
+  );
+  await expect(page.getByRole("link", { name: "LinkedIn" }).first()).toHaveAttribute(
+    "href",
+    /linkedin\.com\/in\/profissional-daniel-andradeti/,
+  );
+});

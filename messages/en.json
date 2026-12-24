@@ -1,0 +1,170 @@
+{
+  "Metadata": {
+    "title": "Daniel Andrade — Senior Software Engineer",
+    "description": "Senior Software Engineer focused on backend engineering, system design and applied AI. Financial systems, APIs, queues and reliable integrations.",
+    "ogAlt": "Daniel Andrade, Senior Software Engineer"
+  },
+  "Nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "aiLab": "AI Lab",
+    "contact": "Contact",
+    "talk": "Let's Talk",
+    "command": "Command palette",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "Hero": {
+    "role": "Senior Software Engineer",
+    "pillars": "Backend Engineering. System Design. Applied AI.",
+    "talk": "Let's Talk",
+    "work": "Explore My Work",
+    "resume": "Download Resume",
+    "location": "Brazil",
+    "localTime": "Local time",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "lattice": "Interactive model of a distributed system. A lighter diagram is shown when WebGL is unavailable."
+  },
+  "About": {
+    "kicker": "About",
+    "title": "Engineering that has to stay correct.",
+    "education": "Education",
+    "languages": "Languages",
+    "courses": "Selected courses",
+    "recommendations": "Public recommendations",
+    "portrait": "Authorial monogram composition for Daniel Andrade"
+  },
+  "Experience": {
+    "kicker": "Experience",
+    "title": "From delivery to technical leadership.",
+    "intro": "A decade of product work, then deeper ownership of financial systems, architecture and team standards.",
+    "context": "Context",
+    "responsibilities": "Responsibilities",
+    "problems": "Problems addressed",
+    "decisions": "Technical decisions",
+    "technologies": "Technologies",
+    "outcomes": "Recorded outcomes",
+    "select": "Select a role"
+  },
+  "Expertise": {
+    "kicker": "Engineering expertise",
+    "title": "Explore the system, not a skill bar.",
+    "intro": "Select a layer of an application to see the related competencies. Professional experience, studies and portfolio-only tools are labelled separately.",
+    "professional": "Professional",
+    "study": "Study / experimental",
+    "portfolio": "This portfolio",
+    "accessible": "Text version of competencies"
+  },
+  "Projects": {
+    "kicker": "Featured projects",
+    "title": "Case studies with an honest status.",
+    "open": "Open case study",
+    "demo": "Open demo",
+    "back": "Back to projects"
+  },
+  "Playground": {
+    "kicker": "Engineering playground",
+    "title": "Proof, not decoration.",
+    "intro": "Three local instruments. Each one runs real logic in the browser and labels what is simulated.",
+    "payments": "Payment processing",
+    "sql": "SQL comparison",
+    "rag": "RAG visualizer"
+  },
+  "Payments": {
+    "create": "Create payment",
+    "burst": "Send 3 requests",
+    "duplicate": "Replay duplicate",
+    "outage": "Toggle provider outage",
+    "reset": "Reset",
+    "speed": "Speed",
+    "queue": "Queue",
+    "logs": "Event log",
+    "processed": "Processed",
+    "duplicates": "Duplicates avoided",
+    "inflight": "In flight",
+    "idle": "Idle",
+    "note": "Fictional payments only. No real transaction is created."
+  },
+  "Sql": {
+    "scenario": "Scenario",
+    "mysql": "MySQL",
+    "sqlserver": "SQL Server",
+    "result": "Result",
+    "divergence": "Divergence",
+    "equivalent": "Results are equivalent",
+    "note": "Comparisons run on local fixtures with a dialect-aware engine. This is not a live MySQL or SQL Server server. Arbitrary SQL is not accepted."
+  },
+  "Rag": {
+    "placeholder": "Ask a question about the demonstration corpus",
+    "run": "Retrieve",
+    "method": "Method: local lexical retrieval (BM25). No language model is generating this answer.",
+    "chunks": "Document chunks",
+    "ranking": "Relevance ranking",
+    "context": "Assembled context",
+    "answer": "Grounded answer",
+    "sources": "Sources",
+    "empty": "No chunk scored high enough to support an answer."
+  },
+  "Assistant": {
+    "kicker": "Ask Daniel AI",
+    "title": "Ask about the work, not a persona.",
+    "intro": "Answers use a local knowledge base of verified professional information. If a local model is unavailable, the assistant stays in search mode and says so.",
+    "placeholder": "Ask about experience, projects or contact",
+    "send": "Send",
+    "modeSearch": "Local search mode",
+    "modeModel": "Local model mode",
+    "loading": "Retrieving verified information…",
+    "error": "The assistant could not complete this request.",
+    "unknown": "I do not have verified information about that.",
+    "suggestions": "Suggested questions"
+  },
+  "Contact": {
+    "kicker": "Contact",
+    "title": "Let's build something meaningful.",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "resume": "Download resume",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "Command": {
+    "placeholder": "Search sections, projects and actions",
+    "empty": "No matching command",
+    "navigate": "Navigate",
+    "projects": "Projects",
+    "actions": "Actions",
+    "copyEmail": "Copy email",
+    "whatsapp": "Open WhatsApp",
+    "linkedin": "Open LinkedIn",
+    "github": "Open GitHub",
+    "resume": "Download resume",
+    "language": "Switch language",
+    "assistant": "Open Ask Daniel AI",
+    "motionOn": "Enable animations",
+    "motionOff": "Reduce animations"
+  },
+  "Footer": {
+    "note": "Professional information is limited to verified public sources and the current resume."
+  },
+  "ProjectPage": {
+    "problem": "Problem",
+    "context": "Context",
+    "solution": "Solution",
+    "architecture": "Architecture",
+    "technologies": "Technologies",
+    "decisions": "Technical decisions",
+    "challenges": "Challenges",
+    "tradeoffs": "Trade-offs",
+    "results": "Recorded results",
+    "status": "Status",
+    "demo": "Interactive demonstration"
+  }
+}

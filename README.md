@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Daniel Andrade — Portfolio
 
-## Getting Started
+International portfolio for Daniel Andrade, Senior Software Engineer.
 
-First, run the development server:
+The site presents verified professional information, case studies with honest status labels, and local engineering demos. It does not invent jobs, metrics or availability.
 
-```bash
+## Run locally
+
+```shell
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/en](http://localhost:3000/en) or [http://localhost:3000/pt-br](http://localhost:3000/pt-br).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Public site: [https://daandrade.github.io/daniel-andrade-portfolio/](https://daandrade.github.io/daniel-andrade-portfolio/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+- `npm run dev` — local development
+- `npm run build` — production build
+- `npm run start` — serve the production build
+- `npm run lint` — ESLint
+- `npm run typecheck` — TypeScript
+- `npm test` — unit tests
+- `npm run test:e2e` — Playwright
 
-To learn more about Next.js, take a look at the following resources:
+## Optional local model
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The assistant works without Ollama. To try a local model, copy `.env.example` to `.env.local` and keep Ollama on `127.0.0.1`. See [docs/OLLAMA.md](docs/OLLAMA.md).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Documentation
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Architecture](docs/ARCHITECTURE.md)
+- [Content updates](docs/CONTENT.md)
+- [Publishing](docs/PUBLISHING.md)
+- [Test report](docs/TEST_REPORT.md)
+- [Unconfirmed information](docs/UNCONFIRMED.md)

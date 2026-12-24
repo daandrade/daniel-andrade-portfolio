@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/en</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://daandrade.github.io/daniel-andrade-portfolio/en" />
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://daandrade.github.io/daniel-andrade-portfolio/pt-br" />
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/en/projects/sql-migration-validator</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/en/projects/atlas</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/en/projects/vitta</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/en/projects/payment-engineering</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/pt-br</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://daandrade.github.io/daniel-andrade-portfolio/en" />
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://daandrade.github.io/daniel-andrade-portfolio/pt-br" />
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/pt-br/projects/sql-migration-validator</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/pt-br/projects/atlas</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/pt-br/projects/vitta</loc>
+</url>
+<url>
+<loc>https://daandrade.github.io/daniel-andrade-portfolio/pt-br/projects/payment-engineering</loc>
+</url>
+</urlset>

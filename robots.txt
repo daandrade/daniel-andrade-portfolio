@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://daandrade.github.io/daniel-andrade-portfolio/sitemap.xml

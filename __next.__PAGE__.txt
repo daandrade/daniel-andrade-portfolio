@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:"/daniel-andrade-portfolio/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:I[97367,["$2"],"OutletBoundary"]
+9:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[97367,["$2"],"$c"]
+e:"MetadataBoundary"
+f:I[97367,["$2"],"$e"]
+10:I[27201,["$2"],"IconMark"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0;url=/daniel-andrade-portfolio/en/"}],["$","title",null,{"children":"Daniel Andrade"}]]}],["$","body",null,{"style":{"background":"#06080C","color":"#F4F7FA","fontFamily":"sans-serif"},"children":["$","p",null,{"style":{"padding":"4rem"},"children":["$","a",null,{"href":"/daniel-andrade-portfolio/en/","style":{"color":"#57E5FF"},"children":"Continue to the portfolio"}]}]}]]}],null,["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"p":"$@b","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"style":{"background":"#06080C","color":"#F4F7FA","fontFamily":"sans-serif"},"children":["$","main",null,{"style":{"padding":"4rem"},"children":[["$","h1",null,{"children":"Página não encontrada / Page not found"}],["$","p",null,{"style":{"marginTop":"1.5rem"},"children":[["$","a",null,{"href":"/daniel-andrade-portfolio/pt-br/","style":{"color":"#57E5FF"},"children":"Voltar ao início"}]," · ",["$","a",null,{"href":"/daniel-andrade-portfolio/en/","style":{"color":"#57E5FF"},"children":"Back home"}]]}]]}]}]}],[]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$9",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"icon","href":"/icon?c8a70893612c069a","type":"image/png","sizes":"64x64"}],["$","$L10","1",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@11","v":null,"s":"$6"}},"u":"$@12","b":"veC5JGl_dht2lwEpATHRE"}
+a:null
+6:300
+12:true
+6:C
+5:"$undefined"
+11:"$undefined"
+b:"$undefined"

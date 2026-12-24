@@ -99,7 +99,7 @@ export function AskDanielPanel() {
         onClick={() => setAssistantOpen(true)}
         className="fixed bottom-3 right-3 z-40 hidden rounded-full bg-blue-strong px-4 py-3 text-sm text-white shadow-lg sm:inline-flex"
       >
-        Ask Daniel AI
+        {t("open")}
       </button>
     );
   }
@@ -108,13 +108,13 @@ export function AskDanielPanel() {
     <div className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-h-[80vh] w-auto max-w-lg flex-col overflow-hidden rounded-[1.6rem] border border-line bg-bg-secondary shadow-2xl md:inset-x-auto md:right-5">
       <div className="flex items-center justify-between border-b border-line px-4 py-3">
         <div>
-          <p className="font-display">Ask Daniel AI</p>
+          <p className="font-display">{t("name")}</p>
           <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-cyan">
             {mode === "model" ? t("modeModel") : t("modeSearch")}
           </p>
         </div>
         <button type="button" onClick={() => setAssistantOpen(false)} className="text-sm text-muted">
-          Close
+          {t("close")}
         </button>
       </div>
       <div className="flex-1 space-y-3 overflow-auto px-4 py-4">

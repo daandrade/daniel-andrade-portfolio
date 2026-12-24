@@ -87,10 +87,10 @@ export function SiteHeader() {
         }`}
       >
         <div className="section-shell flex h-[4.5rem] items-center justify-between gap-4">
-          <Link href="/" className="flex items-center gap-3" aria-label="DA Daniel Andrade">
+          <Link href="/" className="flex items-center gap-3" aria-label={t("home")}>
             <Monogram className="h-9 w-9" />
           </Link>
-          <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-6 lg:flex" aria-label={t("primary")}>
             {sections.map((section) => (
               <a
                 key={section.id}
@@ -138,7 +138,7 @@ export function SiteHeader() {
         </div>
         {open ? (
           <div className="border-t border-line bg-bg-secondary px-4 py-4 lg:hidden">
-            <nav className="flex flex-col gap-3" aria-label="Mobile">
+            <nav className="flex flex-col gap-3" aria-label={t("mobile")}>
               {sections.map((section) => (
                 <a
                   key={section.id}
@@ -157,7 +157,7 @@ export function SiteHeader() {
                   setOpen(false);
                 }}
               >
-                Ask Daniel AI
+                {t("assistant")}
               </button>
               <a href={whatsappHref(locale)} target="_blank" rel="noreferrer" className="py-2">
                 {t("talk")}
@@ -167,7 +167,7 @@ export function SiteHeader() {
         ) : null}
       </header>
       <CommandPalette />
-      <AskDanielPanel />
+      <AskDanielPanel key={locale} />
     </>
   );
 }

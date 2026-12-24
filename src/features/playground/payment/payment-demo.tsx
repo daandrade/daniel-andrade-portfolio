@@ -8,6 +8,7 @@ import {
   createPayment,
   toggleOutage,
   type ComponentId,
+  type PaymentEventCode,
 } from "./engine";
 
 const components: ComponentId[] = [
@@ -30,6 +31,9 @@ export function PaymentDemo() {
     () => state.payments.at(-1)?.idempotencyKey ?? "order-100",
     [state.payments],
   );
+
+  const formatEvent = (code: PaymentEventCode, detail?: string) =>
+    t(`events.${code}`, detail ? { id: detail } : undefined);
 
   useEffect(() => {
     if (!running) return;
@@ -89,7 +93,7 @@ export function PaymentDemo() {
           className="rounded-full border border-line px-4 py-2 text-sm"
           onClick={() => setState((current) => toggleOutage(current))}
         >
-          {t("outage")}: {state.outage ? "on" : "off"}
+          {t("outage")}: {state.outage ? t("on") : t("off")}
         </button>
         <button
           type="button"
@@ -115,8 +119,12 @@ export function PaymentDemo() {
       <div className="mt-6 grid gap-3 md:grid-cols-4">
         {components.map((component) => (
           <div key={component} className="rounded-2xl border border-line p-3">
-            <p className="font-mono text-xs uppercase tracking-[0.14em] text-cyan">{component}</p>
-            <p className="mt-2 text-sm text-muted">{state.componentState[component]}</p>
+            <p className="font-mono text-xs uppercase tracking-[0.14em] text-cyan">
+              {t(`components.${component}`)}
+            </p>
+            <p className="mt-2 text-sm text-muted">
+              {formatEvent(state.componentState[component].code, state.componentState[component].detail)}
+            </p>
           </div>
         ))}
       </div>
@@ -131,7 +139,7 @@ export function PaymentDemo() {
         <ul className="mt-3 max-h-56 space-y-2 overflow-auto font-mono text-xs text-muted">
           {state.events.map((event) => (
             <li key={event.id}>
-              t{event.at} · {event.component} · {event.message}
+              t{event.at} · {t(`components.${event.component}`)} · {formatEvent(event.code, event.detail)}
             </li>
           ))}
         </ul>

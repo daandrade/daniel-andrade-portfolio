@@ -1,15 +1,16 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { PaymentDemo } from "./payment/payment-demo";
 import { RagDemo } from "./rag/rag-demo";
 import { SqlDemo } from "./sql/sql-demo";
 
 export function PlaygroundSection() {
   const t = useTranslations("Playground");
+  const locale = useLocale();
 
   return (
-    <section id="ai-lab" className="section-shell relative z-10 py-24">
+    <section id="ai-lab" className="section-shell section-space relative z-10">
       <p className="kicker">{t("kicker")}</p>
       <h2 className="fluid-title font-display mt-4 max-w-3xl">{t("title")}</h2>
       <p className="mt-5 max-w-2xl text-muted">{t("intro")}</p>
@@ -24,7 +25,7 @@ export function PlaygroundSection() {
         </div>
         <div id="rag">
           <h3 className="mb-4 font-display text-2xl">{t("rag")}</h3>
-          <RagDemo />
+          <RagDemo key={locale} />
         </div>
       </div>
     </section>

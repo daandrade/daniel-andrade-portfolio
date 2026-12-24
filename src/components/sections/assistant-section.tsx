@@ -8,7 +8,7 @@ export function AssistantSection() {
   const { setAssistantOpen } = useAppState();
 
   return (
-    <section id="assistant" className="section-shell relative z-10 py-16">
+    <section id="assistant" className="section-shell section-space relative z-10">
       <div className="surface rounded-[2rem] p-8">
         <p className="kicker">{t("kicker")}</p>
         <h2 className="fluid-title font-display mt-4">{t("title")}</h2>
@@ -18,7 +18,7 @@ export function AssistantSection() {
           onClick={() => setAssistantOpen(true)}
           className="mt-6 rounded-full bg-blue-strong px-5 py-3 text-sm text-white"
         >
-          Ask Daniel AI
+          {t("open")}
         </button>
       </div>
     </section>

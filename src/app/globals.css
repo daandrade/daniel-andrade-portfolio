@@ -108,13 +108,43 @@ a {
   margin-inline: auto;
 }
 
+.hero-shell {
+  padding-top: 6.25rem;
+  padding-bottom: 1.5rem;
+}
+
+.section-space {
+  padding-block: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .hero-shell {
+    padding-bottom: 2rem;
+  }
+
+  .section-space {
+    padding-block: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-shell {
+    padding-top: 6.75rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .section-space {
+    padding-block: 3.5rem;
+  }
+}
+
 section[id] {
   scroll-margin-top: 6.5rem;
 }
 
 body {
   overflow-x: hidden;
-  padding-bottom: 5.5rem;
+  padding-bottom: 4.5rem;
 }
 
 .surface {

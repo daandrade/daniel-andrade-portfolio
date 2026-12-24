@@ -25,7 +25,7 @@ export function buildKnowledgeBase(locale: Locale): KnowledgeChunk[] {
       title: locale === "pt-br" ? "Contato" : "Contact",
       text:
         locale === "pt-br"
-          ? `Email ${siteConfig.email}. LinkedIn ${siteConfig.linkedin}. GitHub ${siteConfig.github}. WhatsApp disponível no site. Localização: Brasil.`
+          ? `E-mail ${siteConfig.email}. LinkedIn ${siteConfig.linkedin}. GitHub ${siteConfig.github}. WhatsApp disponível no site. Localização: Brasil.`
           : `Email ${siteConfig.email}. LinkedIn ${siteConfig.linkedin}. GitHub ${siteConfig.github}. WhatsApp is available on the site. Location: Brazil.`,
       href: "#contact",
     },
@@ -74,7 +74,17 @@ export function buildKnowledgeBase(locale: Locale): KnowledgeChunk[] {
       id: `skill-${category.id}`,
       title: category.title[locale],
       text: `${category.summary[locale]} ${category.skills
-        .map((skill) => `${skill.name} (${skill.evidence})`)
+        .map((skill) => {
+          const evidence =
+            locale === "pt-br"
+              ? skill.evidence === "professional"
+                ? "profissional"
+                : skill.evidence === "study"
+                  ? "estudo"
+                  : "portfólio"
+              : skill.evidence;
+          return `${skill.name[locale]} (${evidence})`;
+        })
         .join(", ")}`,
       href: "#expertise",
     });

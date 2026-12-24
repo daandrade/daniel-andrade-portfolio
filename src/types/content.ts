@@ -42,7 +42,7 @@ export type ProjectItem = {
 export type SkillEvidence = "professional" | "study" | "portfolio";
 
 export type SkillItem = {
-  name: string;
+  name: LocalizedText;
   evidence: SkillEvidence;
 };
 

@@ -20,6 +20,7 @@ type Command = {
 
 export function CommandPalette() {
   const t = useTranslations("Command");
+  const nav = useTranslations("Nav");
   const locale = useLocale() as Locale;
   const router = useRouter();
   const pathname = usePathname();
@@ -36,11 +37,11 @@ export function CommandPalette() {
     };
 
     return [
-      { id: "about", label: "About", group: t("navigate"), run: () => go("#about") },
-      { id: "experience", label: "Experience", group: t("navigate"), run: () => go("#experience") },
-      { id: "projects", label: "Projects", group: t("navigate"), run: () => go("#projects") },
-      { id: "ai", label: "AI Lab", group: t("navigate"), run: () => go("#ai-lab") },
-      { id: "contact", label: "Contact", group: t("navigate"), run: () => go("#contact") },
+      { id: "about", label: nav("about"), group: t("navigate"), run: () => go("#about") },
+      { id: "experience", label: nav("experience"), group: t("navigate"), run: () => go("#experience") },
+      { id: "projects", label: nav("projects"), group: t("navigate"), run: () => go("#projects") },
+      { id: "ai", label: nav("aiLab"), group: t("navigate"), run: () => go("#ai-lab") },
+      { id: "contact", label: nav("contact"), group: t("navigate"), run: () => go("#contact") },
       ...projects.map((project) => ({
         id: project.slug,
         label: project.name[locale],
@@ -101,7 +102,7 @@ export function CommandPalette() {
         run: () => setMotion(reduceMotion ? "full" : "reduce"),
       },
     ];
-  }, [locale, pathname, reduceMotion, router, setAssistantOpen, setMotion, t]);
+  }, [locale, nav, pathname, reduceMotion, router, setAssistantOpen, setMotion, t]);
 
   const filtered = commands.filter((command) =>
     command.label.toLowerCase().includes(query.toLowerCase()),

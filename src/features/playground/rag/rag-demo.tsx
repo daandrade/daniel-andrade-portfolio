@@ -1,13 +1,16 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
+import type { Locale } from "@/types/content";
 import { runRag } from "./engine";
 
 export function RagDemo() {
   const t = useTranslations("Rag");
-  const [query, setQuery] = useState("How does webhook idempotency work?");
-  const [result, setResult] = useState(() => runRag("How does webhook idempotency work?"));
+  const locale = useLocale() as Locale;
+  const defaultQuery = t("defaultQuery");
+  const [query, setQuery] = useState(defaultQuery);
+  const [result, setResult] = useState(() => runRag(defaultQuery, locale));
 
   return (
     <div className="surface rounded-[2rem] p-5 md:p-7">
@@ -16,7 +19,7 @@ export function RagDemo() {
         className="mt-5 flex flex-col gap-3 md:flex-row"
         onSubmit={(event) => {
           event.preventDefault();
-          setResult(runRag(query));
+          setResult(runRag(query, locale));
         }}
       >
         <input

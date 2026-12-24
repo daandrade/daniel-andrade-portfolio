@@ -8,18 +8,22 @@
     "about": "Sobre",
     "experience": "Experiência",
     "projects": "Projetos",
-    "aiLab": "AI Lab",
+    "aiLab": "Lab de IA",
     "contact": "Contato",
     "talk": "Vamos conversar",
     "command": "Paleta de comandos",
     "menu": "Abrir menu",
     "close": "Fechar menu",
     "language": "Idioma",
-    "skip": "Ir para o conteúdo"
+    "skip": "Ir para o conteúdo",
+    "primary": "Principal",
+    "mobile": "Menu móvel",
+    "home": "DA Daniel Andrade",
+    "assistant": "Ask Daniel AI"
   },
   "Hero": {
     "role": "Engenheiro de Software Sênior",
-    "pillars": "Backend Engineering. System Design. Applied AI.",
+    "pillars": "Engenharia de backend. Design de sistemas. IA aplicada.",
     "talk": "Vamos conversar",
     "work": "Ver meu trabalho",
     "resume": "Baixar currículo",
@@ -27,7 +31,7 @@
     "localTime": "Horário local",
     "linkedin": "LinkedIn",
     "github": "GitHub",
-    "email": "Email",
+    "email": "E-mail",
     "whatsapp": "WhatsApp",
     "lattice": "Modelo interativo de um sistema distribuído. Um diagrama mais leve aparece quando o WebGL não está disponível."
   },
@@ -43,7 +47,7 @@
   "Experience": {
     "kicker": "Experiência",
     "title": "Da entrega à liderança técnica.",
-    "intro": "Uma década de trabalho em produto e, depois, mais ownership sobre sistemas financeiros, arquitetura e padrão de time.",
+    "intro": "Uma década de trabalho em produto e, depois, mais responsabilidade sobre sistemas financeiros, arquitetura e padrão de time.",
     "context": "Contexto",
     "responsibilities": "Responsabilidades",
     "problems": "Problemas tratados",
@@ -54,12 +58,20 @@
   },
   "Expertise": {
     "kicker": "Especialidade de engenharia",
-    "title": "Explore o sistema, não uma barra de skill.",
+    "title": "Explore o sistema, não uma barra de nível.",
     "intro": "Selecione uma camada da aplicação para ver as competências relacionadas. Experiência profissional, estudos e ferramentas só deste portfólio aparecem separados.",
     "professional": "Profissional",
     "study": "Estudo / experimental",
     "portfolio": "Este portfólio",
-    "accessible": "Versão textual das competências"
+    "accessible": "Versão textual das competências",
+    "layers": {
+      "frontend": "Interface",
+      "backend": "API / Domínio",
+      "database": "Dados",
+      "cloud": "Execução",
+      "architecture": "Arquitetura",
+      "ai": "IA aplicada"
+    }
   },
   "Projects": {
     "kicker": "Projetos em destaque",
@@ -89,7 +101,33 @@
     "duplicates": "Duplicidades evitadas",
     "inflight": "Em andamento",
     "idle": "Ocioso",
-    "note": "Somente pagamentos fictícios. Nenhuma transação real é criada."
+    "on": "ativado",
+    "off": "desativado",
+    "note": "Somente pagamentos fictícios. Nenhuma transação real é criada.",
+    "components": {
+      "client": "Cliente",
+      "gateway": "Gateway",
+      "service": "Serviço",
+      "queue": "Fila",
+      "worker": "Worker",
+      "provider": "Provedor",
+      "webhook": "Webhook",
+      "database": "Banco de dados"
+    },
+    "events": {
+      "idle": "ocioso",
+      "request": "requisição {id}",
+      "accepted": "aceito",
+      "duplicateBlocked": "duplicata bloqueada para {id}",
+      "created": "pagamento {id} criado",
+      "enqueued": "pagamento {id} enfileirado",
+      "processing": "processando {id}",
+      "unavailable": "indisponível, nova tentativa agendada",
+      "authorized": "pagamento {id} autorizado",
+      "received": "webhook de {id} recebido",
+      "ignoredDuplicate": "webhook duplicado de {id} ignorado",
+      "persisted": "pagamento {id} persistido"
+    }
   },
   "Sql": {
     "scenario": "Cenário",
@@ -109,7 +147,8 @@
     "context": "Contexto montado",
     "answer": "Resposta fundamentada",
     "sources": "Fontes",
-    "empty": "Nenhum trecho teve pontuação suficiente para sustentar uma resposta."
+    "empty": "Nenhum trecho teve pontuação suficiente para sustentar uma resposta.",
+    "defaultQuery": "Como funciona a idempotência de webhook?"
   },
   "Assistant": {
     "kicker": "Ask Daniel AI",
@@ -122,16 +161,19 @@
     "loading": "Recuperando informações verificadas…",
     "error": "O assistente não conseguiu concluir este pedido.",
     "unknown": "Não tenho informação verificada sobre isso.",
-    "suggestions": "Perguntas sugeridas"
+    "suggestions": "Perguntas sugeridas",
+    "open": "Ask Daniel AI",
+    "close": "Fechar",
+    "name": "Ask Daniel AI"
   },
   "Contact": {
     "kicker": "Contato",
     "title": "Vamos construir algo relevante.",
-    "copy": "Copiar email",
-    "copied": "Email copiado",
+    "copy": "Copiar e-mail",
+    "copied": "E-mail copiado",
     "resume": "Baixar currículo",
     "whatsapp": "WhatsApp",
-    "email": "Email",
+    "email": "E-mail",
     "linkedin": "LinkedIn",
     "github": "GitHub"
   },
@@ -141,7 +183,7 @@
     "navigate": "Navegar",
     "projects": "Projetos",
     "actions": "Ações",
-    "copyEmail": "Copiar email",
+    "copyEmail": "Copiar e-mail",
     "whatsapp": "Abrir WhatsApp",
     "linkedin": "Abrir LinkedIn",
     "github": "Abrir GitHub",
@@ -162,9 +204,13 @@
     "technologies": "Tecnologias",
     "decisions": "Decisões técnicas",
     "challenges": "Desafios",
-    "tradeoffs": "Trade-offs",
+    "tradeoffs": "Compromissos técnicos",
     "results": "Resultados registrados",
     "status": "Status",
     "demo": "Demonstração interativa"
+  },
+  "NotFound": {
+    "title": "Página não encontrada",
+    "back": "Voltar ao início"
   }
 }

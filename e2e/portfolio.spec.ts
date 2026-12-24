@@ -50,6 +50,16 @@ test("resume download follows the active locale", async ({ page }) => {
   );
 });
 
+test("portuguese ui does not keep english chrome labels", async ({ page }) => {
+  await page.goto("/pt-br");
+  await expect(page.locator("#hero").getByText("Engenheiro de Software Sênior")).toBeVisible();
+  await expect(page.getByText("Engenharia de backend. Design de sistemas. IA aplicada.")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Ir para o conteúdo" })).toHaveCount(1);
+  await expect(page.locator("#about").getByText("Engenheiro de Software Sênior")).toBeVisible();
+  await expect(page.getByText("Senior Software Engineer")).toHaveCount(0);
+  await expect(page.getByText("Skip to content")).toHaveCount(0);
+});
+
 test("whatsapp email and linkedin links are present", async ({ page }) => {
   await page.goto("/en");
   await expect(page.getByRole("link", { name: "WhatsApp" }).first()).toHaveAttribute(

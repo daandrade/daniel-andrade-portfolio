@@ -47,15 +47,39 @@ export const profile = {
     },
   ],
   courses: [
-    "API RESTful com Laravel e Passport — Udemy",
-    "AWS para Desenvolvedores — EC2, S3 e RDS — Udemy",
-    "Clean Code e Arquitetura de Software — Alura",
-    "Desenvolvimento Web com PHP e Laravel — Alura",
-    "Docker e Kubernetes para Desenvolvedores — Digital Innovation One",
-    "React.js com Redux e Next.js — Udemy",
-    "Scrum Fundamentals Certified (SFC) — SCRUMstudy",
-    "Testes Automatizados com PHP: TDD na prática — Alura",
-  ],
+    {
+      en: "RESTful API with Laravel and Passport — Udemy",
+      "pt-br": "API RESTful com Laravel e Passport — Udemy",
+    },
+    {
+      en: "AWS for Developers — EC2, S3 and RDS — Udemy",
+      "pt-br": "AWS para Desenvolvedores — EC2, S3 e RDS — Udemy",
+    },
+    {
+      en: "Clean Code and Software Architecture — Alura",
+      "pt-br": "Clean Code e Arquitetura de Software — Alura",
+    },
+    {
+      en: "Web Development with PHP and Laravel — Alura",
+      "pt-br": "Desenvolvimento Web com PHP e Laravel — Alura",
+    },
+    {
+      en: "Docker and Kubernetes for Developers — Digital Innovation One",
+      "pt-br": "Docker e Kubernetes para Desenvolvedores — Digital Innovation One",
+    },
+    {
+      en: "React.js with Redux and Next.js — Udemy",
+      "pt-br": "React.js com Redux e Next.js — Udemy",
+    },
+    {
+      en: "Scrum Fundamentals Certified (SFC) — SCRUMstudy",
+      "pt-br": "Scrum Fundamentals Certified (SFC) — SCRUMstudy",
+    },
+    {
+      en: "Automated Tests with PHP: TDD in practice — Alura",
+      "pt-br": "Testes Automatizados com PHP: TDD na prática — Alura",
+    },
+  ] satisfies LocalizedText[],
   recommendations: [
     {
       author: "Gabriel Vasconcelos",

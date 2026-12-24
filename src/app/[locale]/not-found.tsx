@@ -1,11 +1,14 @@
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 
-export default function NotFound() {
+export default async function NotFound() {
+  const t = await getTranslations("NotFound");
+
   return (
-    <main className="section-shell relative z-10 py-40">
-      <h1 className="font-display text-4xl">Page not found</h1>
+    <main className="section-shell hero-shell relative z-10">
+      <h1 className="font-display text-4xl">{t("title")}</h1>
       <Link href="/" className="mt-6 inline-block text-cyan">
-        Back home
+        {t("back")}
       </Link>
     </main>
   );

@@ -21,8 +21,8 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="section-shell relative z-10 py-28">
-      <div className="overflow-hidden rounded-[2.2rem] border border-line bg-bg-secondary px-6 py-16 md:px-12">
+    <section id="contact" className="section-shell section-space relative z-10">
+      <div className="overflow-hidden rounded-[2.2rem] border border-line bg-bg-secondary px-6 py-10 md:px-12 md:py-12">
         <p className="kicker">{t("kicker")}</p>
         <h2 className="fluid-title font-display mt-4 max-w-3xl">{t("title")}</h2>
         <div className="mt-10 flex flex-wrap gap-3">

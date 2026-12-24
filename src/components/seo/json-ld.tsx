@@ -1,14 +1,16 @@
+import { getTranslations } from "next-intl/server";
 import { getSiteUrl, siteConfig } from "@/config/site";
 import { projects } from "@/content/projects";
 import type { Locale } from "@/types/content";
 
-export function JsonLd({ locale }: { locale: Locale }) {
+export async function JsonLd({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "Hero" });
   const siteUrl = getSiteUrl();
   const person = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: siteConfig.name,
-    jobTitle: siteConfig.role,
+    jobTitle: t("role"),
     email: siteConfig.email,
     url: `${siteUrl}/${locale}`,
     address: {
@@ -16,14 +18,24 @@ export function JsonLd({ locale }: { locale: Locale }) {
       addressCountry: "BR",
     },
     sameAs: [siteConfig.linkedin, siteConfig.github],
-    knowsAbout: [
-      "Backend Engineering",
-      "PHP",
-      "Laravel",
-      "Software Architecture",
-      "Financial Systems",
-      "Applied AI",
-    ],
+    knowsAbout:
+      locale === "pt-br"
+        ? [
+            "Engenharia de backend",
+            "PHP",
+            "Laravel",
+            "Arquitetura de software",
+            "Sistemas financeiros",
+            "IA aplicada",
+          ]
+        : [
+            "Backend Engineering",
+            "PHP",
+            "Laravel",
+            "Software Architecture",
+            "Financial Systems",
+            "Applied AI",
+          ],
   };
 
   const works = projects.map((project) => ({

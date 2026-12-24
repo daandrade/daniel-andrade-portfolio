@@ -1,4 +1,6 @@
-import type { SkillCategory } from "@/types/content";
+import type { LocalizedText, SkillCategory } from "@/types/content";
+
+const tech = (name: string): LocalizedText => ({ en: name, "pt-br": name });
 
 export const skillCategories: SkillCategory[] = [
   {
@@ -9,10 +11,10 @@ export const skillCategories: SkillCategory[] = [
       "pt-br": "Experiência profissional em backends PHP, APIs e camadas de serviço.",
     },
     skills: [
-      { name: "PHP", evidence: "professional" },
-      { name: "Laravel", evidence: "professional" },
-      { name: "Symfony", evidence: "professional" },
-      { name: "Yii", evidence: "professional" },
+      { name: tech("PHP"), evidence: "professional" },
+      { name: tech("Laravel"), evidence: "professional" },
+      { name: tech("Symfony"), evidence: "professional" },
+      { name: tech("Yii"), evidence: "professional" },
     ],
   },
   {
@@ -24,11 +26,11 @@ export const skillCategories: SkillCategory[] = [
         "Trabalho confirmado em React, Next.js e Vue.js. TypeScript neste site é uso de portfólio.",
     },
     skills: [
-      { name: "React", evidence: "professional" },
-      { name: "Next.js", evidence: "professional" },
-      { name: "Vue.js", evidence: "professional" },
-      { name: "JavaScript", evidence: "professional" },
-      { name: "TypeScript", evidence: "portfolio" },
+      { name: tech("React"), evidence: "professional" },
+      { name: tech("Next.js"), evidence: "professional" },
+      { name: tech("Vue.js"), evidence: "professional" },
+      { name: tech("JavaScript"), evidence: "professional" },
+      { name: tech("TypeScript"), evidence: "portfolio" },
     ],
   },
   {
@@ -39,9 +41,9 @@ export const skillCategories: SkillCategory[] = [
       "pt-br": "Modelagem relacional, análise de queries, indexação e performance.",
     },
     skills: [
-      { name: "MySQL", evidence: "professional" },
-      { name: "PostgreSQL", evidence: "professional" },
-      { name: "SQL Server", evidence: "professional" },
+      { name: tech("MySQL"), evidence: "professional" },
+      { name: tech("PostgreSQL"), evidence: "professional" },
+      { name: tech("SQL Server"), evidence: "professional" },
     ],
   },
   {
@@ -52,12 +54,12 @@ export const skillCategories: SkillCategory[] = [
       "pt-br": "Serviços AWS usados em entrega, além de containers e CI/CD.",
     },
     skills: [
-      { name: "AWS", evidence: "professional" },
-      { name: "EC2", evidence: "professional" },
-      { name: "S3", evidence: "professional" },
-      { name: "SQS", evidence: "professional" },
-      { name: "Docker", evidence: "professional" },
-      { name: "CI/CD", evidence: "professional" },
+      { name: tech("AWS"), evidence: "professional" },
+      { name: tech("EC2"), evidence: "professional" },
+      { name: tech("S3"), evidence: "professional" },
+      { name: tech("SQS"), evidence: "professional" },
+      { name: tech("Docker"), evidence: "professional" },
+      { name: tech("CI/CD"), evidence: "professional" },
     ],
   },
   {
@@ -68,13 +70,13 @@ export const skillCategories: SkillCategory[] = [
       "pt-br": "Desenho de APIs, processamento assíncrono e sistemas que precisam permanecer consistentes.",
     },
     skills: [
-      { name: "Clean Architecture", evidence: "professional" },
-      { name: "SOLID", evidence: "professional" },
-      { name: "Microservices", evidence: "professional" },
-      { name: "REST APIs", evidence: "professional" },
-      { name: "Messaging", evidence: "professional" },
-      { name: "Queues", evidence: "professional" },
-      { name: "Distributed systems", evidence: "professional" },
+      { name: tech("Clean Architecture"), evidence: "professional" },
+      { name: tech("SOLID"), evidence: "professional" },
+      { name: { en: "Microservices", "pt-br": "Microsserviços" }, evidence: "professional" },
+      { name: { en: "REST APIs", "pt-br": "APIs REST" }, evidence: "professional" },
+      { name: { en: "Messaging", "pt-br": "Mensageria" }, evidence: "professional" },
+      { name: { en: "Queues", "pt-br": "Filas" }, evidence: "professional" },
+      { name: { en: "Distributed systems", "pt-br": "Sistemas distribuídos" }, evidence: "professional" },
     ],
   },
   {
@@ -83,16 +85,16 @@ export const skillCategories: SkillCategory[] = [
     summary: {
       en: "Studies and experimental projects. Not presented as production ML ownership.",
       "pt-br":
-        "Estudos e projetos experimentais. Não apresentados como ownership de ML em produção.",
+        "Estudos e projetos experimentais. Não apresentados como responsabilidade de ML em produção.",
     },
     skills: [
-      { name: "LLMs", evidence: "study" },
-      { name: "RAG", evidence: "study" },
-      { name: "Embeddings", evidence: "study" },
-      { name: "Agents", evidence: "study" },
-      { name: "Tools", evidence: "study" },
-      { name: "Context retrieval", evidence: "study" },
-      { name: "Evaluations", evidence: "study" },
+      { name: tech("LLMs"), evidence: "study" },
+      { name: tech("RAG"), evidence: "study" },
+      { name: tech("Embeddings"), evidence: "study" },
+      { name: { en: "Agents", "pt-br": "Agentes" }, evidence: "study" },
+      { name: { en: "Tools", "pt-br": "Ferramentas" }, evidence: "study" },
+      { name: { en: "Context retrieval", "pt-br": "Recuperação de contexto" }, evidence: "study" },
+      { name: { en: "Evaluations", "pt-br": "Avaliações" }, evidence: "study" },
     ],
   },
 ];

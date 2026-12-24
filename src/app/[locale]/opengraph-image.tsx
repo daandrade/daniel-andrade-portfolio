@@ -15,6 +15,10 @@ export default async function OpenGraphImage({
 }) {
   const { locale } = await params;
   const role = locale === "pt-br" ? "Engenheiro de Software Sênior" : "Senior Software Engineer";
+  const pillars =
+    locale === "pt-br"
+      ? "Engenharia de backend. Design de sistemas. IA aplicada."
+      : "Backend Engineering. System Design. Applied AI.";
 
   return new ImageResponse(
     (
@@ -32,7 +36,7 @@ export default async function OpenGraphImage({
       >
         <div style={{ color: "#57E5FF", fontSize: 24, letterSpacing: 4 }}>DANIEL ANDRADE</div>
         <div style={{ fontSize: 64, lineHeight: 1.05, maxWidth: 900 }}>
-          Backend Engineering. System Design. Applied AI.
+          {pillars}
         </div>
         <div style={{ color: "#9CA9BA", fontSize: 28 }}>{role}</div>
       </div>

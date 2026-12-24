@@ -38,7 +38,7 @@ export default async function ProjectPage({ params }: Props) {
   const typedLocale = locale as Locale;
 
   return (
-    <main className="section-shell relative z-10 pb-24 pt-28">
+    <main className="section-shell hero-shell relative z-10 pb-16">
       <Link href="/#projects" className="text-sm text-cyan">
         {nav("back")}
       </Link>

@@ -17,11 +17,26 @@ export type PaymentRecord = {
   status: PaymentStatus;
 };
 
+export type PaymentEventCode =
+  | "idle"
+  | "request"
+  | "accepted"
+  | "duplicateBlocked"
+  | "created"
+  | "enqueued"
+  | "processing"
+  | "unavailable"
+  | "authorized"
+  | "received"
+  | "ignoredDuplicate"
+  | "persisted";
+
 export type SimEvent = {
   id: string;
   at: number;
   component: ComponentId;
-  message: string;
+  code: PaymentEventCode;
+  detail?: string;
 };
 
 export type SimulatorState = {
@@ -33,7 +48,7 @@ export type SimulatorState = {
   events: SimEvent[];
   duplicatesAvoided: number;
   processed: number;
-  componentState: Record<ComponentId, string>;
+  componentState: Record<ComponentId, { code: PaymentEventCode; detail?: string }>;
 };
 
 const COMPONENTS: ComponentId[] = [
@@ -57,21 +72,26 @@ export function createInitialState(): SimulatorState {
     events: [],
     duplicatesAvoided: 0,
     processed: 0,
-    componentState: Object.fromEntries(COMPONENTS.map((id) => [id, "idle"])) as Record<
-      ComponentId,
-      string
-    >,
+    componentState: Object.fromEntries(
+      COMPONENTS.map((id) => [id, { code: "idle" as const }]),
+    ) as Record<ComponentId, { code: PaymentEventCode; detail?: string }>,
   };
 }
 
-function pushEvent(state: SimulatorState, component: ComponentId, message: string): SimulatorState {
+function pushEvent(
+  state: SimulatorState,
+  component: ComponentId,
+  code: PaymentEventCode,
+  detail?: string,
+): SimulatorState {
+  const event = { code, detail };
   return {
     ...state,
     events: [
-      { id: `${state.tick}-${state.events.length}`, at: state.tick, component, message },
+      { id: `${state.tick}-${state.events.length}`, at: state.tick, component, ...event },
       ...state.events,
     ].slice(0, 40),
-    componentState: { ...state.componentState, [component]: message },
+    componentState: { ...state.componentState, [component]: event },
   };
 }
 
@@ -79,7 +99,7 @@ export function createPayment(
   state: SimulatorState,
   input: { idempotencyKey: string; amount: number },
 ): SimulatorState {
-  let next = pushEvent(state, "client", `request ${input.idempotencyKey}`);
+  let next = pushEvent(state, "client", "request", input.idempotencyKey);
   next = pushEvent(next, "gateway", "accepted");
 
   const existing = next.payments.find((payment) => payment.idempotencyKey === input.idempotencyKey);
@@ -88,7 +108,7 @@ export function createPayment(
       ...next,
       duplicatesAvoided: next.duplicatesAvoided + 1,
     };
-    return pushEvent(next, "service", `duplicate blocked for ${existing.id}`);
+    return pushEvent(next, "service", "duplicateBlocked", existing.id);
   }
 
   const payment: PaymentRecord = {
@@ -104,8 +124,8 @@ export function createPayment(
     queue: [...next.queue, payment.id],
     inflight: [...next.inflight, payment.id],
   };
-  next = pushEvent(next, "service", `created ${payment.id}`);
-  return pushEvent(next, "queue", `enqueued ${payment.id}`);
+  next = pushEvent(next, "service", "created", payment.id);
+  return pushEvent(next, "queue", "enqueued", payment.id);
 }
 
 export function advance(state: SimulatorState): SimulatorState {
@@ -122,7 +142,7 @@ export function advance(state: SimulatorState): SimulatorState {
   }
 
   next = { ...next, queue: rest };
-  next = pushEvent(next, "worker", `processing ${payment.id}`);
+  next = pushEvent(next, "worker", "processing", payment.id);
 
   if (next.outage) {
     const retried = { ...payment, status: "queued" as const };
@@ -131,17 +151,17 @@ export function advance(state: SimulatorState): SimulatorState {
       queue: [...next.queue, payment.id],
       payments: next.payments.map((item) => (item.id === payment.id ? retried : item)),
     };
-    next = pushEvent(next, "provider", "unavailable, retry scheduled");
+    next = pushEvent(next, "provider", "unavailable");
     return next;
   }
 
-  next = pushEvent(next, "provider", `authorized ${payment.id}`);
-  next = pushEvent(next, "webhook", `received ${payment.id}`);
+  next = pushEvent(next, "provider", "authorized", payment.id);
+  next = pushEvent(next, "webhook", "received", payment.id);
 
   const alreadyPaid = payment.status === "authorized";
   if (alreadyPaid) {
     next = { ...next, duplicatesAvoided: next.duplicatesAvoided + 1 };
-    return pushEvent(next, "database", `ignored duplicate webhook ${payment.id}`);
+    return pushEvent(next, "database", "ignoredDuplicate", payment.id);
   }
 
   next = {
@@ -152,7 +172,7 @@ export function advance(state: SimulatorState): SimulatorState {
       item.id === payment.id ? { ...item, status: "authorized" } : item,
     ),
   };
-  return pushEvent(next, "database", `persisted ${payment.id}`);
+  return pushEvent(next, "database", "persisted", payment.id);
 }
 
 export function toggleOutage(state: SimulatorState): SimulatorState {

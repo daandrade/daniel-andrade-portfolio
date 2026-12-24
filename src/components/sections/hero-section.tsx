@@ -14,7 +14,7 @@ export async function HeroSection() {
   const resume = getResume(locale);
 
   return (
-    <section id="hero" className="section-shell relative z-10 grid min-h-screen items-center gap-10 pb-24 pt-28 lg:grid-cols-[1.05fr_0.95fr]">
+    <section id="hero" className="section-shell hero-shell relative z-10 grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
       <div>
         <p className="kicker">{t("role")}</p>
         <h1 className="fluid-hero font-display mt-5">{siteConfig.name}</h1>
@@ -54,12 +54,12 @@ export async function HeroSection() {
             {t("whatsapp")}
           </a>
         </div>
-        <div className="mt-8 mb-10 flex flex-wrap gap-6 font-mono text-xs uppercase tracking-[0.16em] text-muted sm:mb-0">
+        <div className="mt-8 flex flex-wrap gap-6 font-mono text-xs uppercase tracking-[0.16em] text-muted">
           <span>{t("location")}</span>
           <LocalClock label={t("localTime")} />
         </div>
       </div>
-      <div className="relative min-h-[380px] overflow-hidden rounded-[2rem] border border-line bg-bg-secondary/40 lg:min-h-[560px]">
+      <div className="relative min-h-[280px] overflow-hidden rounded-[2rem] border border-line bg-bg-secondary/40 md:min-h-[340px] lg:min-h-[480px]">
         <div className="absolute inset-0">
           <HeroLattice label={t("lattice")} />
         </div>
